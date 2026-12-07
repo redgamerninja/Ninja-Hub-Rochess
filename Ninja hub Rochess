@@ -1,3 +1,1 @@
-Bro i make keyless hubs..... stop trying to get the source
-
 loadstring(game:HttpGet("https://flowauth.net/v1/loaders/0b465dd6ca03a8691d080d2de2346c39.lua"))()
